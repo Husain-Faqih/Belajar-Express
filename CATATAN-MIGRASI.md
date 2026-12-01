@@ -16,3 +16,7 @@ Sebelum menjalankan skrip migrasi, pengguna **wajib membuat cadangan (backup) fi
 
 - Skrip tidak memberikan jaminan keamanan pada database yang memiliki struktur tabel lain di luar ketentuan utama.
 - Kondisi seperti tabel soal yang kosong serta skenario gabungan soal dan pelanggan tetap akan diproses/termigrasi, sehingga pengguna perlu memeriksa kembali hasil akhirnya secara manual.
+
+## 4. Jumlah soal dummy pada tabel soal kosong
+
+- Pada skenario database dengan tabel soal yang kosong, proses migrasi menambahkan 2 baris soal dummy ke dalam tabel soal saat inisialisasi/pengisian data awal.
